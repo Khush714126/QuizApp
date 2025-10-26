@@ -1,0 +1,114 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 15px 30px;
+  border-bottom: 2px solid #ffdd00;
+}
+
+.logo {
+  font-family: 'Press Start 2P', sans-serif;
+  font-size: 18px;
+  color: #ffdd00;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #ffe680;
+  font-family: 'Press Start 2P', sans-serif;
+  font-size: 12px;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffdd00;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: #222;
+  color: #ffdd00;
+}
+
+.hero h1 {
+  font-size: 22px;
+  font-family: 'Press Start 2P', sans-serif;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 12px;
+  color: #ffe680;
+  margin-bottom: 30px;
+}
+
+.cta-button {
+  padding: 15px 25px;
+  background: #ffdd00;
+  border: none;
+  cursor: pointer;
+  font-family: 'Press Start 2P', sans-serif;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cta-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 12px #ffdd00;
+}
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.feature-card {
+  background: #333;
+  padding: 20px;
+  border: 2px solid #ffdd00;
+  font-family: 'Press Start 2P', sans-serif;
+  color: #ffe680;
+  width: 200px;
+  text-align: center;
+}
+
+/* Leaderboard Preview */
+.leaderboard-preview {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.leaderboard-preview h2 {
+  color: #ffdd00;
+  font-family: 'Press Start 2P', sans-serif;
+  margin-bottom: 20px;
+}
+
+.leaderboard-preview ol {
+  list-style: none;
+  padding: 0;
+  font-family: 'Press Start 2P', sans-serif;
+  color: #ffe680;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: #ffdd00;
+  font-size: 10px;
+  font-family: 'Press Start 2P', sans-serif;
+}

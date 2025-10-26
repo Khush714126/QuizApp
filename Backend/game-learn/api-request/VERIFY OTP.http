@@ -1,0 +1,2 @@
+### Verify email OTP
+POST http://localhost:4000/api/auth/verify-email?email=khushjain052@gmail.com&otp=136825

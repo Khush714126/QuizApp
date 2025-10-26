@@ -1,0 +1,160 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.quiz-layout {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  min-height: 100vh;
+  width: 100vw; /* Full width */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px;
+  color: #fff;
+  margin: 0; 
+}
+
+/* Header */
+.game-header {
+  background: #ff9800;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 30px;
+  text-align: center;
+  color: #fff;
+}
+
+.game-header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.game-header p {
+  font-size: 1.2rem;
+}
+
+/* Quiz Container */
+.quiz-container {
+  background: #fff;
+  color: #333;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.controls select,
+.controls button {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.controls select {
+  background: #ffffffcc;
+  color: #333;
+}
+
+.controls button {
+  background: #ff5722;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.controls button:hover {
+  transform: scale(1.1);
+  background: #e64a19;
+}
+
+/* Questions */
+.questions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.question-card {
+  background: #f7f7f7;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.question-card h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Options */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.option-btn {
+  background: #4caf50;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.option-btn:hover {
+  background: #66bb6a;
+  transform: scale(1.05);
+}
+
+.option-btn.selected {
+  background: #2196f3;
+}
+
+/* Submit Button */
+.submit-btn {
+  margin-top: 20px;
+  background: #f44336;
+  color: white;
+  font-size: 1.2rem;
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #d32f2f;
+}
+
+/* Score Board */
+.score-board {
+  margin-top: 30px;
+  background: #673ab7;
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 1.5rem;
+  color: #fff;
+  text-align: center;
+}

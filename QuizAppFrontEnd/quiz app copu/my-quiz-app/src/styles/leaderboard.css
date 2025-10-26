@@ -1,0 +1,53 @@
+.leaderboard-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.leaderboard-container h1 {
+  font-size: 2rem;
+  color: #f1c40f;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #111;
+  border: 2px solid #f1c40f;
+}
+
+.leaderboard-table th, .leaderboard-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 2px solid #333;
+}
+
+.leaderboard-table th {
+  color: #f1c40f;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.leaderboard-table td {
+  font-size: 0.9rem;
+}
+
+.leaderboard-table tr:hover {
+  background-color: #222;
+}
+
+/* Style for the top 3 ranks */
+.leaderboard-table tr:nth-child(1) td:first-child { color: #ffd700; } /* Gold */
+.leaderboard-table tr:nth-child(2) td:first-child { color: #c0c0c0; } /* Silver */
+.leaderboard-table tr:nth-child(3) td:first-child { color: #cd7f32; } /* Bronze */
+
+.leaderboard-loading {
+    font-size: 1.5rem;
+    color: #f1c40f;
+}
